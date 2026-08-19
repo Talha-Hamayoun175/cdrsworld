@@ -1,0 +1,60 @@
+@theme {
+  --color-brand-primary: #007fd8;
+  --color-brand-primary-strong: #006bb8;
+  --color-brand-primary-soft: #e8f4fc;
+  --color-brand-secondary: #005590;
+  --color-brand-secondary-deep: #003a63;
+  --color-brand-accent: #eccd52;
+  --color-brand-accent-strong: #d4b63a;
+  --color-brand-accent-ink: #3d3208;
+
+  --color-canvas: #f7f4ec;
+  --color-canvas-soft: #eef6fb;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f3efe4;
+
+  --color-ink: #1a2330;
+  --color-ink-secondary: #4a5563;
+  --color-ink-muted: #6b7280;
+  --color-ink-inverse: #ffffff;
+
+  --color-line: #d9d3c6;
+  --color-line-strong: #c4bba8;
+
+  --color-success: #2f6f4e;
+  --color-warning: #b45309;
+  --color-error: #b42318;
+  --color-focus: #007fd8;
+
+  --font-sans: var(--font-jakarta), "Segoe UI", system-ui, sans-serif;
+  --font-display: var(--font-jakarta), "Segoe UI", system-ui, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgba(26, 35, 48, 0.06);
+  --shadow-lift: 0 8px 24px rgba(26, 35, 48, 0.08);
+  --shadow-overlay: 0 16px 40px rgba(26, 35, 48, 0.12);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+}
+
+:root {
+  --color-background: #f7f4ec;
+  --color-background-soft: #eef6fb;
+  --color-text-primary: #1a2330;
+  --color-text-secondary: #4a5563;
+  --color-text-muted: #6b7280;
+  --color-border: #d9d3c6;
+  --color-overlay: rgba(0, 58, 99, 0.55);
+  --color-overlay-strong: rgba(0, 58, 99, 0.72);
+  --header-height: 5rem;
+  --container-max: 80rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
